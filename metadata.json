@@ -1,0 +1,8 @@
+{
+  "name": "EARTH TREK",
+  "description": "An all-in-one ecosystem for trekking enthusiasts: journey planning, health monitoring, outdoor commerce, survival support, and expert tour guides.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
